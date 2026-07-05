@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { resolveWorktreePath, resolveWorktreeBaseDir } from './paths.js';
+import { resolveWorktreePath, resolveWorktreeBaseDir } from './paths';
 
 describe('resolveWorktreeBaseDir', () => {
   test('should return sibling directory named <repo>-worktree when given main repo path', () => {

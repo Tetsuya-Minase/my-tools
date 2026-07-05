@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { parseArgs, UsageError } from './args.js';
+import { parseArgs, UsageError } from './args';
 
 describe('parseArgs', () => {
   describe('add', () => {

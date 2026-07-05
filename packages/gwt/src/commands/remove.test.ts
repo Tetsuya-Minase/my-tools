@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vitest';
-import { RemoveCommand } from './remove.js';
-import { createMockGit, createMockIo } from './test-helpers.js';
+import { RemoveCommand } from './remove';
+import { createMockGit, createMockIo } from './test-helpers';
 
 describe('RemoveCommand', () => {
   describe('execute', () => {

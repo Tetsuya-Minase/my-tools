@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { sanitizeBranchName } from './branch.js';
+import { sanitizeBranchName } from './branch';
 
 describe('sanitizeBranchName', () => {
   test('should replace slash with hyphen when branch contains a slash', () => {

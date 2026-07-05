@@ -1,5 +1,5 @@
 import path from 'node:path';
-import { sanitizeBranchName } from './branch.js';
+import { sanitizeBranchName } from './branch';
 
 /**
  * メインリポジトリのパスから worktree 配置用ベースディレクトリを求める。

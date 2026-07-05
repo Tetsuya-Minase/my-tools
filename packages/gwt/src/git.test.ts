@@ -4,7 +4,7 @@ import { promisify } from 'node:util';
 import { mkdtemp, rm, writeFile, realpath, access } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { ZxGitClient } from './git.js';
+import { ZxGitClient } from './git';
 
 const exec = promisify(execFile);
 

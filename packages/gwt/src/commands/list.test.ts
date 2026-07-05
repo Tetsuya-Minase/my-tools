@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vitest';
-import { ListCommand } from './list.js';
-import { createMockGit, createMockIo } from './test-helpers.js';
+import { ListCommand } from './list';
+import { createMockGit, createMockIo } from './test-helpers';
 
 describe('ListCommand', () => {
   describe('execute', () => {

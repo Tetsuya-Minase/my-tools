@@ -1,6 +1,6 @@
-import type { GitClient } from '../git.js';
-import type { Io } from '../io.js';
-import { resolveWorktreePath } from '../core/paths.js';
+import type { GitClient } from '../git';
+import type { Io } from '../io';
+import { resolveWorktreePath } from '../core/paths';
 
 export class AddCommand {
   constructor(

@@ -1,5 +1,5 @@
-import type { GitClient } from '../git.js';
-import type { Io } from '../io.js';
+import type { GitClient } from '../git';
+import type { Io } from '../io';
 
 export interface MockGitOptions {
   mainWorktreePath?: string;

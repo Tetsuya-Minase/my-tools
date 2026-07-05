@@ -1,5 +1,5 @@
 import { describe, test, expect, vi, afterEach } from 'vitest';
-import { consoleIo } from './io.js';
+import { consoleIo } from './io';
 
 describe('consoleIo', () => {
   afterEach(() => {

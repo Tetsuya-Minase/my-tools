@@ -1,10 +1,10 @@
 import { ProcessOutput } from 'zx';
-import { parseArgs, UsageError, USAGE, type ParsedArgs } from './core/args.js';
-import { ZxGitClient } from './git.js';
-import { consoleIo, type Io } from './io.js';
-import { AddCommand } from './commands/add.js';
-import { RemoveCommand } from './commands/remove.js';
-import { ListCommand } from './commands/list.js';
+import { parseArgs, UsageError, USAGE, type ParsedArgs } from './core/args';
+import { ZxGitClient } from './git';
+import { consoleIo, type Io } from './io';
+import { AddCommand } from './commands/add';
+import { RemoveCommand } from './commands/remove';
+import { ListCommand } from './commands/list';
 
 async function main(argv: string[]): Promise<number> {
   const io: Io = consoleIo;

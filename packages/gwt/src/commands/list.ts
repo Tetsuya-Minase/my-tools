@@ -1,0 +1,13 @@
+import type { GitClient } from '../git';
+import type { Io } from '../io';
+
+export class ListCommand {
+  constructor(
+    private readonly git: GitClient,
+    private readonly io: Io,
+  ) {}
+
+  async execute(): Promise<void> {
+    this.io.out(await this.git.listWorktrees());
+  }
+}
